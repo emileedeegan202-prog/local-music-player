@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">音乐播放器插画</title>
+  <desc id="desc">唱片、耳机和声波组成的现代音乐视觉图。</desc>
+  <defs>
+    <linearGradient id="bg" x1="90" y1="50" x2="810" y2="570" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF1FF"/>
+      <stop offset="0.52" stop-color="#F6FAFF"/>
+      <stop offset="1" stop-color="#E8FFF6"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="240" y1="110" x2="660" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B6CFF"/>
+      <stop offset="1" stop-color="#16B8A6"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="282" y1="160" x2="620" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111A2E"/>
+      <stop offset="0.54" stop-color="#263B69"/>
+      <stop offset="1" stop-color="#0E1527"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#1A2B52" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="900" height="620" rx="46" fill="url(#bg)"/>
+  <path d="M102 443C190 558 375 581 523 538C672 495 802 387 786 251C770 115 612 58 462 73C312 88 170 176 102 298C68 360 67 398 102 443Z" fill="#DCE9FF"/>
+  <path d="M129 191C201 89 358 58 481 83C604 108 691 190 715 298C739 406 700 540 585 568C470 596 279 538 192 453C105 368 57 293 129 191Z" fill="#FFFFFF" opacity=".62"/>
+  <g filter="url(#shadow)">
+    <circle cx="450" cy="312" r="166" fill="url(#disc)"/>
+    <circle cx="450" cy="312" r="128" fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="2"/>
+    <circle cx="450" cy="312" r="92" fill="none" stroke="#FFFFFF" stroke-opacity=".14" stroke-width="2"/>
+    <circle cx="450" cy="312" r="54" fill="#F7FAFF"/>
+    <circle cx="450" cy="312" r="18" fill="#246BFF"/>
+  </g>
+  <path d="M276 309C276 208 354 126 450 126C546 126 624 208 624 309" fill="none" stroke="url(#blue)" stroke-width="28" stroke-linecap="round"/>
+  <rect x="231" y="300" width="62" height="116" rx="31" fill="#246BFF"/>
+  <rect x="607" y="300" width="62" height="116" rx="31" fill="#16B8A6"/>
+  <g fill="#246BFF" opacity=".9">
+    <rect x="155" y="258" width="18" height="86" rx="9"/>
+    <rect x="190" y="221" width="18" height="160" rx="9"/>
+    <rect x="225" y="276" width="18" height="58" rx="9"/>
+  </g>
+  <g fill="#16B8A6" opacity=".9">
+    <rect x="658" y="255" width="18" height="92" rx="9"/>
+    <rect x="693" y="206" width="18" height="190" rx="9"/>
+    <rect x="728" y="278" width="18" height="54" rx="9"/>
+  </g>
+  <path d="M570 162V95L650 114V181" fill="none" stroke="#246BFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="558" cy="183" r="26" fill="#246BFF"/>
+  <circle cx="640" cy="202" r="26" fill="#246BFF"/>
+  <path d="M240 477H662" stroke="#BCD1F3" stroke-width="16" stroke-linecap="round"/>
+  <path d="M240 477H438" stroke="url(#blue)" stroke-width="16" stroke-linecap="round"/>
+</svg>
